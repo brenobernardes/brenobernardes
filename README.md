@@ -1,11 +1,53 @@
-## Olá! Meu nome é Breno Bernardes!!
+# Olá, eu sou o Breno Bernardes 👋
 
-Front-end Developer
+## Sobre mim
 
-Comecei a minha trajetória na área da tecnologia quando me formei no curso Técnico em Eletrônica em 2013. Nessa época tive meu primeiro contato com a programação. Aprendi linguagem C, desenvolvendo projetos para PIC e arduíno. Sempre tive interesse em aprender programação para WEB, e no início de 2020 fiz meu primeiro "Wello World" com HTML5 e CSS3. De lá pra cá, venho aprendendo um pouco mais sobre as tecnologias web, como: JS, React, Typescript.
+Sou formado em Análise e Desenvolvimento de Sistemas e trabalho com desenvolvimento de sites, automações em Python e agentes de IA.
 
-<p align="center">
-    <a href="https://www.linkedin.com/in/breno-bernardes/">
-        <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&labelColor=blue">
-    </a>
-</p>
+Meu primeiro contato com programação foi no curso Técnico em Eletrônica, escrevendo em C para projetos com PIC e Arduino. Em 2020 comecei a estudar desenvolvimento web e segui para a graduação, concluída em 2026.
+
+## 🎓 Formação
+
+- Tecnólogo em Análise e Desenvolvimento de Sistemas · 2026
+- Técnico em Eletrônica · 2013
+
+## 🌎 Idiomas
+
+- Português: nativo
+- Inglês: fluente
+
+## 🛠️ Tecnologias
+
+HTML · CSS · JavaScript · TypeScript · React · Next.js · Node.js · Python · Git
+
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/brenobernardes) · breno.pbernardes@gmail.com
+
+---
+
+# Hi, I'm Breno Bernardes 👋
+
+## About me
+
+I hold a degree in Systems Analysis and Development and work on website development, Python automations and AI agents.
+
+My first contact with programming was in an Electronic Technician course, writing C for PIC and Arduino projects. In 2020 I started studying web development and went on to my degree, completed in 2026.
+
+## 🎓 Education
+
+- Associate Degree in Systems Analysis and Development · 2026
+- Electronic Technician · 2013
+
+## 🌎 Languages
+
+- Portuguese: native
+- English: fluent
+
+## 🛠️ Technologies
+
+HTML · CSS · JavaScript · TypeScript · React · Next.js · Node.js · Python · Git
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/brenobernardes) · breno.pbernardes@gmail.com
