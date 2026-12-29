@@ -22,7 +22,7 @@ HTML · CSS · JavaScript · TypeScript · React · Next.js · Node.js · Python
 
 ## 📫 Contato
 
-[LinkedIn](https://www.linkedin.com/in/brenobernardes) · breno.pbernardes@gmail.com
+[LinkedIn](https://www.linkedin.com/in/breno-bernardes) · breno.pbernardes@gmail.com
 
 ---
 
@@ -50,4 +50,4 @@ HTML · CSS · JavaScript · TypeScript · React · Next.js · Node.js · Python
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/brenobernardes) · breno.pbernardes@gmail.com
+[LinkedIn](https://www.linkedin.com/in/breno-bernardes) · breno.pbernardes@gmail.com
